@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sabores do Brasil en Piura | Comida Brasileña Artesanal por Pedido</title>
+  <meta
+    name="description"
+    content="Descubre los auténticos sabores de Brasil sin salir de Piura. Bocaditos salados, pasteles, dulces y postres tradicionales brasileños elaborados artesanalmente por pedido anticipado."
+  />
+  <meta name="theme-color" content="#17422C" />
+
+  <!-- Open Graph / WhatsApp Preview -->
+  <link rel="canonical" href="https://icemanperu.github.io/sabores-do-brasil/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_PE" />
+  <meta property="og:site_name" content="Sabores do Brasil" />
+  <meta property="og:url" content="https://icemanperu.github.io/sabores-do-brasil/" />
+  <meta property="og:title" content="🇧🇷 Sabores do Brasil — Autenticidade em cada mordida!" />
+  <meta
+    property="og:description"
+    content="Uma experiência brasileira em Piura! Salgados, bolos y sobremesas artesanales por pedido anticipado. Consulta precios por WhatsApp: 907 277 200."
+  />
+  <meta property="og:image" content="https://icemanperu.github.io/sabores-do-brasil/images/og-preview.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta
+    property="og:image:alt"
+    content="Sabores do Brasil en Piura: Coxinhas, Bolo de Cenoura, Pão de Queijo y Sonhos Recheados"
+  />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Sabores do Brasil en Piura | Autenticidade em cada mordida!" />
+  <meta
+    name="twitter:description"
+    content="Comida brasileña artesanal en Piura por pedido anticipado. Salgados, bolos y sobremesas. Pedidos por WhatsApp: 907 277 200."
+  />
+  <meta name="twitter:image" content="https://icemanperu.github.io/sabores-do-brasil/images/og-preview.jpg" />
+
+  <!-- Favicon inline (sin dependencias externas) -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2317422C'/%3E%3Cpath d='M32 14L50 32L32 50L14 32Z' fill='%23E9B949'/%3E%3Ccircle cx='32' cy='32' r='8' fill='%2317422C'/%3E%3C/svg%3E"
+  />
+
+  <!-- Tipografías editoriales y legibles -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Datos estructurados locales (sin precios, horarios ni dirección inventados) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FoodEstablishment",
+      "name": "Sabores do Brasil",
+      "description": "Comida brasileña artesanal en Piura, Perú. Salgados, bolos y sobremesas tradicionales elaborados por una persona nativa de Brasil mediante pedidos anticipados.",
+      "servesCuisine": "Brasileña",
+      "telephone": "+51907277200",
+      "areaServed": {
+        "@type": "City",
+        "name": "Piura",
+        "containedInPlace": {
+          "@type": "Country",
+          "name": "Perú"
+        }
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Piura",
+        "addressRegion": "Piura",
+        "addressCountry": "PE"
+      }
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#cardapio">Saltar al menú</a>
+
+  <!-- ==================== CABECERA FIJA ==================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand-link" href="#inicio" aria-label="Sabores do Brasil - Ir al inicio">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 36 36" fill="none">
+            <rect width="36" height="36" rx="10" fill="#17422C" />
+            <path d="M18 6.5L29.5 18L18 29.5L6.5 18L18 6.5Z" fill="#E9B949" />
+            <circle cx="18" cy="18" r="5" fill="#17422C" />
+          </svg>
+        </span>
+        <span class="brand-text" id="headerBrand">🇧🇷 Sabores do Brasil</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#historia">Nossa história</a>
+        <a href="#cardapio">Nosso Cardápio</a>
+        <a href="#como-pedir">Como fazer seu pedido</a>
+        <a href="#contacto">Contato</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="header-cart-btn"
+          id="headerCartBtn"
+          aria-label="Abrir mi pedido"
+          aria-controls="orderDrawer"
+          aria-expanded="false"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+            <path d="M3 6h18" />
+            <path d="M16 10a4 4 0 0 1-8 0" />
+          </svg>
+          <span class="header-cart-label">Mi pedido</span>
+          <span class="cart-count-pill" id="headerCartCount" hidden>0</span>
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Abrir menú de navegación"
+          aria-expanded="false"
+          aria-controls="mobileNav"
+        >
+          <span class="menu-toggle-bar"></span>
+          <span class="menu-toggle-bar"></span>
+          <span class="menu-toggle-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <nav aria-label="Navegación móvil">
+        <a href="#inicio">Inicio</a>
+        <a href="#historia">Nossa história</a>
+        <a href="#cardapio">Nosso Cardápio</a>
+        <a href="#como-pedir">Como fazer seu pedido</a>
+        <a href="#contacto">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== 1. HERO ==================== -->
+    <section class="hero" id="inicio">
+      <div class="hero-accent-orb" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-brand-kicker" id="heroBrand">🇧🇷 Sabores do Brasil</p>
+          <p class="hero-slogan" id="heroSlogan">Autenticidade em cada mordida!</p>
+          <h1 class="hero-title" id="heroMainPhrase">Uma experiência brasileira em Piura!</h1>
+          <p class="hero-intro" id="heroIntro"></p>
+
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="#cardapio">
+              <span>Ver cardápio</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+            <a
+              class="btn btn-outline-light"
+              id="heroWhatsappBtn"
+              href="https://wa.me/51907277200"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+              </svg>
+              <span>Pedir por WhatsApp</span>
+            </a>
+          </div>
+
+          <div class="hero-facts" aria-label="Información del servicio">
+            <span>Piura, Perú</span>
+            <span class="fact-dot" aria-hidden="true"></span>
+            <span>Pedidos anticipados</span>
+            <span class="fact-dot" aria-hidden="true"></span>
+            <span>Elaboración artesanal</span>
+          </div>
+        </div>
+
+        <div class="hero-gallery" id="heroGallery" aria-label="Especialidades destacadas de Sabores do Brasil">
+          <!-- Renderizado desde data/menu.js -->
+        </div>
+      </div>
+
+      <div class="hero-wave" aria-hidden="true">
+        <svg viewBox="0 0 1440 56" fill="none" preserveAspectRatio="none">
+          <path d="M0 28C240 60 480 0 720 26C960 52 1200 10 1440 30V56H0V28Z" fill="#FBF7EE" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- ==================== 2. NUESTRA HISTORIA ==================== -->
+    <section class="story-section section-pad" id="historia">
+      <div class="container story-grid">
+        <div class="story-visual reveal">
+          <div class="story-photo-main">
+            <img
+              src="images/bolo-de-coco.webp"
+              alt="Bolo de Coco casero recién preparado"
+              loading="lazy"
+              decoding="async"
+              width="822"
+              height="529"
+            />
+          </div>
+          <div class="story-photo-accent">
+            <img
+              src="images/sonhos-recheados.webp"
+              alt="Sonhos Recheados artesanales con azúcar"
+              loading="lazy"
+              decoding="async"
+              width="440"
+              height="480"
+            />
+          </div>
+          <div class="story-stamp" aria-hidden="true">
+            <span>Feito à mão</span>
+            <strong>Brasil · Piura</strong>
+          </div>
+        </div>
+
+        <div class="story-copy reveal">
+          <p class="section-eyebrow">Nossa história</p>
+          <h2 class="section-title">Un pedacito de Brasil hecho en casa</h2>
+          <p class="story-lead" id="storyText"></p>
+
+          <div class="handmade-seal">
+            <div class="seal-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 20s-7-4.5-9-9.5C1.5 6.8 4.4 4 7.7 4c1.9 0 3.4 1 4.3 2.4C12.9 5 14.4 4 16.3 4 19.6 4 22.5 6.8 21 10.5 19 15.5 12 20 12 20Z" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="seal-title" id="handmadeSealTitle"></h3>
+              <p class="seal-text" id="handmadeSealText"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. NOSSO CARDÁPIO ==================== -->
+    <section class="catalog-section section-pad" id="cardapio">
+      <div class="container">
+        <div class="catalog-header reveal">
+          <p class="section-eyebrow">Catálogo artesanal</p>
+          <h2 class="section-title">Nosso Cardápio</h2>
+          <p class="catalog-subtitle">
+            Elige tus favoritos, indica la cantidad y arma tu pedido para enviarlo por WhatsApp.
+          </p>
+          <div class="price-note-banner" role="note">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+            </svg>
+            <span id="catalogPriceNote">Consulta precios por WhatsApp</span>
+          </div>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filtrar productos por categoría" id="filterBar">
+          <!-- Renderizado desde app.js -->
+        </div>
+
+        <div id="catalogContainer" class="catalog-container" aria-live="polite">
+          <!-- Categorías y productos renderizados desde data/menu.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. COMO FAZER SEU PEDIDO ==================== -->
+    <section class="steps-section section-pad" id="como-pedir">
+      <div class="container">
+        <div class="section-heading-center reveal">
+          <p class="section-eyebrow">Pedidos anticipados</p>
+          <h2 class="section-title">Como fazer seu pedido</h2>
+          <p class="steps-intro" id="orderingIntro"></p>
+        </div>
+
+        <ol class="steps-grid" id="stepsGrid">
+          <!-- Renderizado desde data/menu.js -->
+        </ol>
+      </div>
+    </section>
+
+    <!-- ==================== 5. CIERRE Y CONTACTO ==================== -->
+    <section class="closing-section" id="contacto">
+      <div class="container closing-inner reveal">
+        <div class="closing-copy">
+          <p class="closing-eyebrow" id="closingTitle">Faça seu pedido!</p>
+          <h2 class="closing-headline" id="closingSubtitle">Um pedacinho do Brasil para você! 🇧🇷</h2>
+          <p class="closing-text" id="closingText"></p>
+
+          <div class="delivery-cards" aria-label="Opciones de entrega">
+            <div class="delivery-card">
+              <span class="delivery-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2" />
+                  <path d="M15 18H9" />
+                  <path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14" />
+                  <circle cx="17" cy="18" r="2" />
+                  <circle cx="7" cy="18" r="2" />
+                </svg>
+              </span>
+              <div>
+                <strong>Entrega a domicilio</strong>
+                <span>Coordinamos tu entrega por WhatsApp.</span>
+              </div>
+            </div>
+
+            <div class="delivery-card">
+              <span class="delivery-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                  <polyline points="9 22 9 12 15 12 15 22" />
+                </svg>
+              </span>
+              <div>
+                <strong>Recojo personal</strong>
+                <span>Retira tu pedido coordinando la fecha.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="closing-cta-card">
+          <p class="contact-label" id="contactLabel">Pedidos e informações:</p>
+          <a class="contact-phone" id="contactPhoneLink" href="tel:+51907277200">907 277 200</a>
+          <p class="closing-note">Consulta precios por WhatsApp</p>
+          <a
+            class="btn btn-gold btn-block"
+            id="closingWhatsappBtn"
+            href="https://wa.me/51907277200"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+            </svg>
+            <span id="closingWhatsappLabel">Pedir pelo WhatsApp</span>
+          </a>
+        </div>
+      </div>
+
+      <footer class="site-footer">
+        <div class="container footer-inner">
+          <p class="footer-brand" id="footerBrand">🇧🇷 Sabores do Brasil · Autenticidade em cada mordida!</p>
+          <p class="footer-meta" id="footerText">Piura, Perú · Pedidos antecipados · Entrega e retirada</p>
+        </div>
+      </footer>
+    </section>
+  </main>
+
+  <!-- ==================== BOTÓN FLOTANTE «MI PEDIDO» ==================== -->
+  <button
+    type="button"
+    class="floating-cart-btn"
+    id="floatingCartBtn"
+    aria-label="Ver resumen de mi pedido"
+    aria-controls="orderDrawer"
+    aria-expanded="false"
+  >
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+      <path d="M3 6h18" />
+      <path d="M16 10a4 4 0 0 1-8 0" />
+    </svg>
+    <span>Mi pedido</span>
+    <span class="floating-badge" id="floatingCartCount">0</span>
+  </button>
+
+  <!-- ==================== TOAST DE CONFIRMACIÓN ==================== -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- ==================== PANEL «MI PEDIDO» ==================== -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside
+    class="order-drawer"
+    id="orderDrawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="orderDrawerTitle"
+    hidden
+  >
+    <div class="drawer-header">
+      <div>
+        <h2 id="orderDrawerTitle" class="drawer-title">Mi pedido</h2>
+        <p class="drawer-subtitle" id="drawerItemSummary">0 productos seleccionados</p>
+      </div>
+      <button type="button" class="drawer-close" id="drawerCloseBtn" aria-label="Cerrar resumen del pedido">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18" />
+          <path d="m6 6 12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="drawer-price-note">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="10" />
+        <path d="M12 16v-4" />
+        <path d="M12 8h.01" />
+      </svg>
+      <span id="drawerPriceNote">Consulta precios por WhatsApp</span>
+    </div>
+
+    <div class="drawer-body">
+      <div id="orderEmptyState" class="empty-order">
+        <p class="empty-order-title">Tu pedido aún está vacío</p>
+        <p class="empty-order-text">Explora nuestro cardápio y agrega tus salgados, bolos o sobremesas favoritos.</p>
+        <button type="button" class="btn btn-primary" id="browseMenuBtn">Ver cardápio</button>
+      </div>
+
+      <ul class="order-items-list" id="orderItemsList" aria-label="Productos en tu pedido"></ul>
+
+      <div class="clear-order-wrap" id="clearOrderWrap" hidden>
+        <button type="button" class="text-btn-danger" id="clearOrderBtn">Vaciar pedido</button>
+      </div>
+
+      <form class="order-form" id="orderForm" novalidate>
+        <h3 class="order-form-heading">Datos para coordinar tu pedido</h3>
+
+        <div class="form-field">
+          <label for="customerName">Nombre <span class="req">*</span></label>
+          <input
+            type="text"
+            id="customerName"
+            name="customerName"
+            autocomplete="name"
+            placeholder="Tu nombre"
+            required
+          />
+          <p class="field-error" id="errName" hidden></p>
+        </div>
+
+        <div class="form-field">
+          <label for="desiredDate">Fecha deseada <span class="req">*</span></label>
+          <input
+            type="date"
+            id="desiredDate"
+            name="desiredDate"
+            required
+          />
+          <p class="field-error" id="errDate" hidden></p>
+        </div>
+
+        <fieldset class="form-field fieldset-clean">
+          <legend>Forma de entrega <span class="req">*</span></legend>
+          <div class="delivery-options">
+            <label class="radio-card" for="deliveryDomicilio">
+              <input type="radio" id="deliveryDomicilio" name="deliveryType" value="domicilio" />
+              <span class="radio-card-body">
+                <strong>Entrega a domicilio</strong>
+                <small>Indícanos tu dirección</small>
+              </span>
+            </label>
+            <label class="radio-card" for="deliveryRecojo">
+              <input type="radio" id="deliveryRecojo" name="deliveryType" value="recojo" />
+              <span class="radio-card-body">
+                <strong>Recojo personal</strong>
+                <small>Coordinamos por WhatsApp</small>
+              </span>
+            </label>
+          </div>
+          <p class="field-error" id="errDelivery" hidden></p>
+        </fieldset>
+
+        <div class="form-field" id="addressField" hidden>
+          <label for="customerAddress">Dirección de entrega <span class="req">*</span></label>
+          <input
+            type="text"
+            id="customerAddress"
+            name="customerAddress"
+            autocomplete="street-address"
+            placeholder="Calle, número, referencia"
+          />
+          <p class="field-error" id="errAddress" hidden></p>
+        </div>
+
+        <div class="form-field">
+          <label for="customerComments">Comentarios <span class="opt">(opcional)</span></label>
+          <textarea
+            id="customerComments"
+            name="customerComments"
+            rows="3"
+            placeholder="Algún detalle o indicación especial para tu pedido"
+          ></textarea>
+        </div>
+
+        <details class="message-preview" id="messagePreviewDetails">
+          <summary>Ver mensaje para WhatsApp</summary>
+          <pre id="messagePreviewText" class="message-preview-box"></pre>
+        </details>
+
+        <div class="form-summary-error" id="formSummaryError" role="alert" hidden></div>
+      </form>
+    </div>
+
+    <div class="drawer-footer">
+      <button type="button" class="btn btn-whatsapp btn-block" id="sendWhatsappBtn">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+        </svg>
+        <span>Enviar pedido por WhatsApp</span>
+      </button>
+      <button type="button" class="btn-link-subtle" id="copyMessageBtn">Copiar mensaje</button>
+    </div>
+  </aside>
+
+  <script src="data/menu.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
